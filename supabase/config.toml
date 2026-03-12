@@ -1,0 +1,7 @@
+project_id = "vxhfpragifmoqgviwecq"
+
+[functions.telegram-motivation]
+verify_jwt = false
+
+[functions.telegram-scheduler]
+verify_jwt = false
